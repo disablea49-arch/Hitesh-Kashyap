@@ -1,0 +1,6 @@
+{
+  "name": "Real DJ X",
+  "description": "Futuristic 3D DJ mixer and music production studio with dual scratch decks, real-time DSP audio effects, 16-step beat maker, mix recording, local music library, and compliant YouTube browsing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
